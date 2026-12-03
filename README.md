@@ -120,6 +120,7 @@ Il materiale è organizzato nelle seguenti cartelle:
 - [Link alla Documentazione Ufficiale](docs/README.md)
 - [Software Consigliati](resources/tools.md)
 - [Community e Forum](resources/community.md)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — indice in inglese e cinese di simulatori, piattaforme robotiche e risorse sull’apprendimento robotico.
 
 ---
 
